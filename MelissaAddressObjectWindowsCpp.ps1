@@ -77,7 +77,7 @@ class DLLConfig {
 ######################### Config ###########################
 
 # Product release the updater pulls files for
-$RELEASE_VERSION = '2026.10'
+$RELEASE_VERSION = '2026.11'
 $ProductName = "DQ_ADDR_DATA"
 
 # Uses the location of the .ps1 file 
